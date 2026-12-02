@@ -6,4 +6,6 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', String(isOpen));
   });
 }
-document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+document.querySelectorAll('[data-year]').forEach((el) => {
+  el.textContent = new Date().getFullYear();
+});
