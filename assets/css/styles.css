@@ -494,7 +494,7 @@ button {
   transition:background .2s,color .2s
 }
 
-.project-card:hover .card-arrow,.portfolio-item:hover .card-arrow {
+.project-card:hover .card-arrow {
   background:var(--paper);
   color:var(--ink)
 }
@@ -1237,7 +1237,7 @@ button {
   transition:transform .6s ease
 }
 
-.portfolio-item:hover .photo-visual img,.project-card:hover .photo-visual img {
+.project-card:hover .photo-visual img {
   transform:scale(1.035)
 }
 
